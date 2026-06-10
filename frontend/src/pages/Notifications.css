@@ -1,0 +1,49 @@
+.notifications-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.notification-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: white;
+  border: 1px solid #E8E8E8;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: all 0.2s;
+}
+
+.notification-card.unread {
+  border-left: 4px solid #2E7D32;
+  background: #FAFFFA;
+}
+
+.notification-card.read {
+  opacity: 0.7;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content p {
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.notification-date {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.notification-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: 16px;
+}
+
+.notification-actions button {
+  white-space: nowrap;
+}

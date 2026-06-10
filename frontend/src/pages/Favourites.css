@@ -1,0 +1,57 @@
+.favourites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.favourite-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #E8E8E8;
+  transition: all 0.2s;
+  color: inherit;
+  text-decoration: none;
+}
+
+.favourite-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.favourite-card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.favourite-card-body {
+  padding: 20px;
+}
+
+.favourite-card-body h3 {
+  color: #1B1B1B;
+  margin-bottom: 8px;
+}
+
+.favourite-card-body p {
+  color: #666;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.remove-fav-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: none;
+  border: 1px solid #E0E0E0;
+  border-radius: 6px;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.remove-fav-btn:hover {
+  border-color: #D32F2F;
+  color: #D32F2F;
+}
